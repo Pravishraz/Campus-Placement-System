@@ -11,8 +11,8 @@ dist/
 build/
 
 # Uploaded resumes
-backend/uploads/*
-!backend/uploads/.gitkeep
+Backend/uploads/*
+!Backend/uploads/.gitkeep
 
 # Logs
 *.log
