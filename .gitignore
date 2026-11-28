@@ -1,0 +1,1 @@
+node_modules/\n.env\ndist/\nbackend/uploads/*\n!backend/uploads/.gitkeep\n
